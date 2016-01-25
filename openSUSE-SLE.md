@@ -28,11 +28,11 @@ one with `gensslcert`).
 
 Add the Jangouts repository for the distribution you're using. You should
 check the [list of
-repositories](http://download.opensuse.org/repositories/home:/mlin7442:/hackweek11/).
+repositories](http://download.opensuse.org/repositories/network:/jangouts/).
 For example, for openSUSE Leap 42.1:
 
     zypper ar -f -r \
-      http://download.opensuse.org/repositories/home:/mlin7442:/hackweek11/openSUSE_42.1/home:mlin7442:hackweek11.repo
+      http://download.opensuse.org/repositories/network:/jangouts/openSUSE_Leap_42.1/network:jangouts.repo
 
 Use `zypper` to install packages:
 
